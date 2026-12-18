@@ -35,9 +35,9 @@ summary: 'PyNN (pronounced ''pine'') is a simulator-independent language for bui
 release:
   source: pypi
   package_name: PyNN
-  version: 0.14.0
-  published: '2026-11-19'
-  etag: '"TRN/wOTZnl3YEYKF/CpUIA"'
+  version: 0.14.1
+  published: '2026-12-17'
+  etag: '"4nVto6hLwHnf6YEeHJjByw"'
 urls:
   homepage: http://neuralensemble.org/PyNN/
   source: https://github.com/NeuralEnsemble/PyNN/
