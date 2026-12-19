@@ -12,9 +12,9 @@ summary: 'NESTML is a domain-specific language for neuron and synapse models. Th
 release:
   source: pypi
   package_name: nestml
-  version: 9.0.1
-  published: '2026-10-29'
-  etag: '"VzIFk1rG8nhYSA/i0D8THw"'
+  version: 9.1.0
+  published: '2026-12-18'
+  etag: '"SHt+zztOXR52YKQ406u2WA"'
 urls:
   homepage: https://nestml.readthedocs.org/
   source: https://github.com/nest/nestml/
