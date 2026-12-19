@@ -591,11 +591,11 @@
       }
     ],
     "release": {
-      "etag": "\"VzIFk1rG8nhYSA/i0D8THw\"",
+      "etag": "\"SHt+zztOXR52YKQ406u2WA\"",
       "package_name": "nestml",
-      "published": "2026-10-29",
+      "published": "2026-12-18",
       "source": "pypi",
-      "version": "9.0.1"
+      "version": "9.1.0"
     },
     "summary": "<p>NESTML is a domain-specific language for neuron and synapse models. These dynamical models can be used in simulations of brain activity on several platforms, in particular the NEST Simulator. NESTML combines an easy to understand, yet powerful syntax; a flexible processing toolchain, written in Python; and good simulation performance by means of code generation (C++ for NEST Simulator).</p>",
     "urls": {
